@@ -1,6 +1,6 @@
 # Snake Game
 
-A simple Snake Game built using **HTML, CSS, and JavaScript** as part of my JavaScript learning journey at Sheriyans Coding School.
+A simple Snake Game built using **HTML, CSS, and JavaScript** as part of my JavaScript learning.
 
 ### Features
 - Classic Snake Game mechanics.
